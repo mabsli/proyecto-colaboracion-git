@@ -7,3 +7,5 @@ Integrante 1:
 Integrante 2:
 - Nombre: ---
 - Rol: Revisor
+
+- Cambio: Aporte del colaborador en su rama
