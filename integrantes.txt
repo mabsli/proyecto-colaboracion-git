@@ -1,0 +1,9 @@
+Proyecto: Colaboración en GitHub
+
+Integrante 1:
+- Nombre: Andrea
+- Rol: Desarrollador
+
+Integrante 2:
+- Nombre: ---
+- Rol: Revisor
